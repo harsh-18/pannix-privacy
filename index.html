@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — Pannix</title>
-  <meta name="description" content="Privacy Policy for Pannix, the offline-first document scanner and OCR app (io.github.harsh18.pannix)." />
+  <meta name="description" content="Privacy Policy for Pannix, the offline-first document scanner and OCR app (dev.vyoms.pannix)." />
   <meta property="og:title" content="Pannix — Privacy Policy" />
   <meta property="og:description" content="Scan. Save. Share. On-device, private, no login required." />
   <meta property="og:image" content="https://harsh-18.github.io/pannix-privacy/feature_graphic_1024x500.png" />
@@ -19,8 +19,6 @@
       --ink-muted: #5B6675;
       --border: #E2DDD3;
       --accent-soft: #EEF3F8;
-      --warn-bg: #FDF6E9;
-      --warn-border: #D9A441;
       --radius: 10px;
       --max-width: 780px;
     }
@@ -81,16 +79,6 @@
       margin: 0;
       font-size: 0.92rem;
       color: var(--ink-muted);
-    }
-
-    .placeholder {
-      background-color: var(--warn-bg);
-      border: 1px dashed var(--warn-border);
-      color: #6B4E16;
-      padding: 0.05em 0.35em;
-      border-radius: 4px;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.9em;
     }
 
     .summary-box {
@@ -250,9 +238,9 @@
       <span class="brand">Pannix &bull; Privacy Policy</span>
       <h1>Privacy Policy for Pannix</h1>
       <p class="meta">
-        Package ID: <code>io.github.harsh18.pannix</code> &nbsp;|&nbsp;
-        Effective Date: December 25, 2026 &nbsp;|&nbsp;
-        Last Updated: December 25, 2026
+        Package ID: <code>dev.vyoms.pannix</code> &nbsp;|&nbsp;
+        Effective Date: December 30, 2026 &nbsp;|&nbsp;
+        Last Updated: December 30, 2026
       </p>
     </header>
 
@@ -261,7 +249,7 @@
       <ul>
         <li><strong>Your documents stay on your device.</strong> Scanning, cropping, PDF creation, and OCR (English/Latin &amp; Devanagari) run locally on your phone. Pannix has <strong>no servers, no user accounts, and no cloud upload</strong>.</li>
         <li><strong>Minimal permissions.</strong> Pannix does not request Camera, Storage, Location, Contacts, Microphone, or Phone permissions.</li>
-        <li><strong>Free version shows ads via Google AdMob</strong> (with Google UMP consent management where required). A one-time <strong>Remove Ads</strong> purchase (<code>remove_ads</code>) via Google Play Billing disables ads and prevents AdMob/UMP from initializing.</li>
+        <li><strong>Free version shows ads via Google AdMob</strong> (with Google UMP consent management where required). AdMob and consent collection are active for free users. A one-time <strong>Remove Ads</strong> purchase (<code>remove_ads</code>) via Google Play Billing disables ads and prevents AdMob/UMP from initializing.</li>
         <li><strong>No analytics/crash SDKs</strong> such as Firebase Analytics or Crashlytics are included in v1.</li>
       </ul>
     </div>
@@ -287,10 +275,10 @@
     <section id="who-we-are">
       <h2>1. Who We Are</h2>
       <p>
-        This Privacy Policy describes how <span class="placeholder">[FOUNDER: Legal Name]</span> (&ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;) handles information in connection with the <strong>Pannix</strong> Android application (package ID <code>io.github.harsh18.pannix</code>, the &ldquo;App&rdquo;).
+        This Privacy Policy describes how Harsh Verma, operating as Vyom Studios (&ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;) handles information in connection with the <strong>Pannix</strong> Android application (package ID <code>dev.vyoms.pannix</code>, the &ldquo;App&rdquo;).
       </p>
       <p>
-        For privacy inquiries or to exercise your legal rights, contact us at <span class="placeholder">[FOUNDER: Support Email]</span>.
+        For privacy inquiries or to exercise your legal rights, contact us at <a href="mailto:support@vyoms.dev">support@vyoms.dev</a>. Developer information is also available at <a href="https://vyoms.dev" target="_blank" rel="noopener noreferrer">vyoms.dev</a>.
       </p>
     </section>
 
@@ -335,12 +323,12 @@
             </tr>
             <tr>
               <td><strong>Google Mobile Ads (AdMob)</strong><br /><code>play-services-ads:24.2.0</code></td>
-              <td>Displays banner and post-export interstitial ads in the free version.</td>
-              <td>May collect and share the Google Advertising ID (<code>AD_ID</code>), App Set ID, IP address (used to infer approximate location), ad interactions/impressions, crash logs, diagnostics, and performance data for ad delivery, measurement, and fraud prevention. Development/RC builds use Google&rsquo;s official test ad IDs; live AdMob IDs are used in public production releases.</td>
+              <td>Displays banner and post-export interstitial ads in the free version. AdMob is active for free users of the public production release.</td>
+              <td>May collect and share the Google Advertising ID (<code>AD_ID</code>), App Set ID, IP address (used to infer approximate location), ad interactions/impressions, crash logs, diagnostics, and performance data for ad delivery, measurement, and fraud prevention.</td>
             </tr>
             <tr>
               <td><strong>Google User Messaging Platform (UMP)</strong><br /><code>user-messaging-platform:4.0.0</code></td>
-              <td>Requests and manages user privacy/ad consent in EEA, UK, and other applicable regions.</td>
+              <td>Requests and manages user privacy/ad consent in EEA, UK, and other applicable regions. Consent collection is active for free users.</td>
               <td>Communicates with Google to determine if a consent dialog is required and records your consent preferences. AdMob measurement initialization is delayed (<code>DELAY_APP_MEASUREMENT_INIT=true</code>) until consent status is resolved.</td>
             </tr>
             <tr>
@@ -377,7 +365,7 @@
     <section id="remove-ads">
       <h2>5. Remove Ads Purchase (Play Billing)</h2>
       <p>
-        If you purchase the one-time <strong>Remove Ads</strong> option (<code>remove_ads</code>), Pannix disables all banner and interstitial ads and skips initializing both the Google Mobile Ads SDK and the Google UMP SDK on subsequent launches once the entitlement is cached locally. Note: Immediately after a fresh reinstall or after clearing app data, Google Play Billing must reconnect asynchronously to restore your purchase before the local cache is refreshed.
+        If you purchase the one-time <strong>Remove Ads</strong> option (<code>remove_ads</code>), Pannix disables all banner and interstitial ads and skips initializing both the Google Mobile Ads SDK and the Google UMP SDK on subsequent launches once the entitlement is cached locally. After a fresh reinstall or after clearing app data, Pannix asks Google Play Billing to restore a previous purchase before treating the install as ad-supported. If that restore check confirms <code>remove_ads</code>, ads and consent SDKs stay off. If the restore check does not confirm a purchase, the free version may show ads. For purchase or billing questions, contact <a href="mailto:billing@vyoms.dev">billing@vyoms.dev</a>.
       </p>
     </section>
 
@@ -399,7 +387,7 @@
         <li><strong>Right to Access &amp; Summary:</strong> Ask what personal data (if any) we control. As noted above, we do not operate servers or store your documents.</li>
         <li><strong>Right to Correction &amp; Erasure:</strong> Delete local documents anytime in-app or by uninstalling the App, and reset your Advertising ID in Android Settings.</li>
         <li><strong>Right to Withdraw Consent:</strong> Where consent is collected for personalized ads via Google UMP, you can update or withdraw it via the App&rsquo;s privacy options (when shown in Settings) or via your device&rsquo;s ad privacy settings.</li>
-        <li><strong>Right of Grievance Redressal:</strong> Contact our designated Grievance Officer at <span class="placeholder">[FOUNDER: Support Email]</span> (Name: Harsh Verma).</li>
+        <li><strong>Right of Grievance Redressal:</strong> Contact our designated Grievance Officer, Harsh Verma, at <a href="mailto:support@vyoms.dev">support@vyoms.dev</a>.</li>
       </ul>
     </section>
 
@@ -426,7 +414,7 @@
     <section id="children">
       <h2>10. Children&rsquo;s Privacy</h2>
       <p>
-        Pannix is a general-audience productivity utility not directed to children under 13 on Google Play. In India, under Section 9 of the Digital Personal Data Protection Act, 2023 (with full core enforcement scheduled for May 13, 2027), individuals under 18 are treated as children and are not subject to tracking, behavioural monitoring, or targeted advertising directed at them. In development and initial release builds without live ads enabled (<code>LIVE_ADS_ENABLED = false</code>), Pannix does not initiate personalized advertising requests. If you believe a child has provided personal data to us, please contact <span class="placeholder">[FOUNDER: Support Email]</span> so we can assist promptly.
+        Pannix is a general-audience productivity utility not directed to children under 13 on Google Play. In India, under Section 9 of the Digital Personal Data Protection Act, 2023 (with full core enforcement scheduled for May 13, 2027), individuals under 18 are treated as children and are not subject to tracking, behavioural monitoring, or targeted advertising directed at them. If you believe a child has provided personal data to us, please contact <a href="mailto:support@vyoms.dev">support@vyoms.dev</a> so we can assist promptly.
       </p>
     </section>
 
@@ -443,17 +431,21 @@
         If you have questions about this Privacy Policy, data protection, or your rights, please contact:
       </p>
       <ul>
-        <li><strong>Developer / Data Fiduciary:</strong> Harsh Verma</li>
-        <li><strong>Support / Grievance Email:</strong> <span class="placeholder">[FOUNDER: Support Email]</span></li>
+        <li><strong>Developer / Data Fiduciary:</strong> Harsh Verma, operating as Vyom Studios</li>
+        <li><strong>Grievance Officer:</strong> Harsh Verma</li>
+        <li><strong>Support / Privacy / Grievance Email:</strong> <a href="mailto:support@vyoms.dev">support@vyoms.dev</a></li>
+        <li><strong>Purchase / Billing Email:</strong> <a href="mailto:billing@vyoms.dev">billing@vyoms.dev</a></li>
+        <li><strong>General Feedback:</strong> <a href="mailto:feedback@vyoms.dev">feedback@vyoms.dev</a></li>
+        <li><strong>Website:</strong> <a href="https://vyoms.dev" target="_blank" rel="noopener noreferrer">https://vyoms.dev</a></li>
         <li><strong>Location / Country:</strong> India</li>
         <li><strong>Policy URL:</strong> <a href="https://harsh-18.github.io/pannix-privacy/">https://harsh-18.github.io/pannix-privacy/</a></li>
-        <li><strong>Effective Date / Last Updated:</strong> December 25, 2026</li>
+        <li><strong>Effective Date / Last Updated:</strong> December 30, 2026</li>
       </ul>
     </section>
 
     <footer>
       <p>
-        &copy; 2026 Pannix (Harsh Verma). All rights reserved. &mdash; Pannix (<code>io.github.harsh18.pannix</code>).
+        &copy; 2026 Pannix (Harsh Verma, operating as Vyom Studios). All rights reserved. &mdash; Pannix (<code>dev.vyoms.pannix</code>).
       </p>
     </footer>
   </main>
